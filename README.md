@@ -39,7 +39,7 @@ Beyond Product Hunt: this is the comprehensive list of **launch platforms** for 
 - **[TinyLaunch](https://www.tinylaunch.com)** · DR 55 · conditional dofollow · free + paid tier — Competitor.
 - **[PeerPush](https://peerpush.net)** · DR 50 · dofollow · free — GEO-friendly: optimizes for AI-readable structured data.
 - **[Fazier](https://fazier.com)** · DR 45 · nofollow · free
-- **[Uneed](https://www.uneed.best)** · DR 32 · dofollow · free + paid tier
+- **[Uneed](https://www.uneed.best)** · DR 77 · conditional dofollow · free + paid tier
 
 ## Tier 3 — Emerging (DR < 30)
 
