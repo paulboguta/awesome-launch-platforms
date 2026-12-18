@@ -51,6 +51,7 @@ Beyond Product Hunt: this is the comprehensive list of **launch platforms** for 
 - **[Open Launch](https://openlaunch.ai)** · DR 30 · nofollow · free
 - **[Launch Vault](https://www.launchvault.dev)** · DR 30 · nofollow · free
 - **[NextGen Tools](https://www.nxgntools.com)** · DR 25 · conditional dofollow · free + paid tier
+- **[LaunchWren](https://launchwren.com)** · DR · dofollow · free — Free weekly launch platform for indie makers. Every approved launch gets a followed link, open traffic stats and written feedback from other makers.
 
 ## How to Submit Efficiently
 
