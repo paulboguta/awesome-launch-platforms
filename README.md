@@ -37,6 +37,7 @@ Beyond Product Hunt: this is the comprehensive list of **launch platforms** for 
 
 - **[Peerlist Launchpad](https://peerlist.io)** · DR 64 · nofollow · free — Weekly launchpad (Wed-Sun).
 - **[TinyLaunch](https://www.tinylaunch.com)** · DR 55 · conditional dofollow · free + paid tier — Competitor.
+- **[RankInPublic](https://rankinpublic.xyz/agents)** · DR 55 · dofollow (badge/social) / nofollow · free + paid tier — Curated SaaS directory & weekly tournament launchpad with keyless Agent API (`POST /api/agent/submit`, `/llms.txt`).
 - **[PeerPush](https://peerpush.net)** · DR 50 · dofollow · free — GEO-friendly: optimizes for AI-readable structured data.
 - **[Fazier](https://fazier.com)** · DR 45 · nofollow · free
 - **[Uneed](https://www.uneed.best)** · DR 32 · dofollow · free + paid tier
