@@ -29,6 +29,7 @@ Beyond Product Hunt: this is the comprehensive list of **launch platforms** for 
 - **[Product Hunt](https://www.producthunt.com)** · DR 91 · dofollow · free — Schedule launch day.
 - **[F6S](https://www.f6s.com)** · DR 72 · dofollow · free — Startup ecosystem platform — also doubles as accelerator/program discovery.
 - **[BetaList](https://betalist.com)** · DR 67 · dofollow · free + paid tier — Pre-launch or recently-launched only.
+- **[AffiliList](https://www.affililist.com/submit)** · DR 30+ · dofollow · paid ($39 one-time) · Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - **[Startup Ranking](https://www.startupranking.com)** · DR 60 · conditional dofollow · free + paid tier
 
 ## Tier 2 — Strong Authority (DR 30–59)
